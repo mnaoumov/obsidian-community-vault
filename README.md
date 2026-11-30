@@ -20,7 +20,15 @@ linter-yaml-title-alias: 'База знаний сообщества "Obsidian �
 - В настройках Obsidian выключены Wiki-ссылки и настроены относительные ссылки для лучшей переносимости хранилища между различными платформами.
 - В хранилище включен и настроен плагин [Linter](<./Плагины/Linter.md>), которым нужно форматировать все изменения (`Ctrl + S`).
 
-## Filing an issue (for AI agents and humans)
+## Support
+
+<!-- markdownlint-disable MD033 -->
+
+<a href="https://www.buymeacoffee.com/mnaoumov" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="60" width="217"></a>
+
+<!-- markdownlint-enable MD033 -->
+
+### Filing an issue (for AI agents and humans)
 
 Open issues through the [issue forms](https://github.com/mnaoumov/obsidian-community-vault/issues/new/choose), not as blank issues.
 
