@@ -20,7 +20,6 @@ title: mnaoumov
   - [Root Folder Context Menu](<../Плагины/Root Folder Context Menu.md>)
   - [Smart Rename](<../Плагины/Smart Rename.md>)
 - Сопровождающий плагинов
-  - [Consistent Attachments and Links](<../Плагины/Consistent Attachments and Links.md>)
   - [Custom Attachment Location](<../Плагины/Custom Attachment Location.md>)
 - Сопровождающий проектов
   - [obsidian-typings](<../Скрипты и утилиты/obsidian-typings.md>)
